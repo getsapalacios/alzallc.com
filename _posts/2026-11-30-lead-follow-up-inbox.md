@@ -18,7 +18,7 @@ That is how many small businesses lose leads. It is not because the price was wr
 
 This post explains why speed matters, where leads get lost, what good follow-up looks like, and how to choose between your options.
 
-**The short version:** many leads go to whoever replies first, and only 3% of companies reply within 5 minutes (NP Digital, February 2026). Answer every new lead within minutes, follow up twice, and track every lead in one list. [Get the one-page checklist (PDF)](/assets/downloads/lead-follow-up-inbox-checklist.pdf).
+**The short version:** many leads go to whoever replies first, and only 3% of companies reply within 5 minutes (NP Digital, February 2026). Answer every new lead within minutes, follow up twice, and track every lead in one list. [Get the one-page checklist](#checklist).
 
 ## Speed decides who wins the job
 
@@ -110,7 +110,9 @@ You can do this today, before you automate anything:
 
 If you do only steps 3 and 4, you will already follow up better than many businesses.
 
-**[Download the one-page checklist (PDF)](/assets/downloads/lead-follow-up-inbox-checklist.pdf)**
+<div class="kit-signup" id="checklist">
+<script async data-uid="0628ff5c9a" src="https://alza-services-llc.kit.com/0628ff5c9a/index.js"></script>
+</div>
 
 ## Software is the tool. Someone still has to do the work.
 
