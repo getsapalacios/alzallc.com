@@ -12,14 +12,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms &amp; Conditions | Alza Services</title>
+  <link rel="stylesheet" href="/assets/css/brand.css" />
   <style>
     /* ── Reset & Base ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      color: #1a1a2e;
-      background: #ffffff;
+      color: var(--alza-navy);
+      background: var(--alza-white);
       line-height: 1.6;
     }
     a { color: inherit; text-decoration: none; }
@@ -27,14 +28,14 @@
 
     /* ── Design Tokens ── */
     :root {
-      --dark:       #1a1a2e;
-      --accent:     #0f3460;
-      --cta:        #f9b233;
-      --cta-hover:  #e09a1a;
-      --light-bg:   #f8f9fc;
-      --border:     #e2e6ef;
-      --text-muted: #6b7280;
-      --white:      #ffffff;
+      --dark:       var(--alza-navy);
+      --accent:     var(--alza-blue);
+      --cta:        var(--alza-gold);
+      --cta-hover:  var(--alza-gold-hover);
+      --light-bg:   var(--alza-light);
+      --border:     var(--alza-border);
+      --text-muted: var(--alza-muted);
+      --white:      var(--alza-white);
       --max-w:      1120px;
       --radius:     8px;
     }

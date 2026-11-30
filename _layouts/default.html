@@ -28,17 +28,18 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="{{ social_image }}" />
   <meta name="twitter:image:alt" content="{{ page.image.alt | escape }}" />{% endif %}
+  <link rel="stylesheet" href="/assets/css/brand.css" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --dark: #1a1a2e;
-      --gold: #f9b233;
-      --gold-hover: #e09a1a;
-      --link: #0f3460;
-      --light-bg: #f8f9fc;
-      --border: #e2e6ef;
-      --text-muted: #6b7280;
-      --white: #ffffff;
+      --dark: var(--alza-navy);
+      --gold: var(--alza-gold);
+      --gold-hover: var(--alza-gold-hover);
+      --link: var(--alza-blue);
+      --light-bg: var(--alza-light);
+      --border: var(--alza-border);
+      --text-muted: var(--alza-muted);
+      --white: var(--alza-white);
       --radius: 8px;
     }
     body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: var(--dark); background: var(--white); line-height: 1.7; }
