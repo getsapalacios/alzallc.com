@@ -30,14 +30,15 @@
     "description": "Alza Services sets up and runs workflow automation for small businesses, so follow-up and admin work stop slipping. Book a free 30-minute workflow review."
   }
   </script>
+  <link rel="stylesheet" href="/assets/css/brand.css" />
   <style>
     /* ── Reset & Base ── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      color: #1a1a2e;
-      background: #ffffff;
+      color: var(--alza-navy);
+      background: var(--alza-white);
       line-height: 1.6;
     }
     a { color: inherit; text-decoration: none; }
@@ -45,14 +46,14 @@
 
     /* ── Design Tokens ── */
     :root {
-      --dark:       #1a1a2e;
-      --accent:     #0f3460;
-      --cta:        #f9b233;
-      --cta-hover:  #e09a1a;
-      --light-bg:   #f8f9fc;
-      --border:     #e2e6ef;
-      --text-muted: #6b7280;
-      --white:      #ffffff;
+      --dark:       var(--alza-navy);
+      --accent:     var(--alza-blue);
+      --cta:        var(--alza-gold);
+      --cta-hover:  var(--alza-gold-hover);
+      --light-bg:   var(--alza-light);
+      --border:     var(--alza-border);
+      --text-muted: var(--alza-muted);
+      --white:      var(--alza-white);
       --max-w:      1120px;
       --radius:     8px;
     }
@@ -119,7 +120,7 @@
     .nav-cta { font-size: 0.9rem; padding: 10px 22px; }
     .nav-links { display: flex; align-items: center; gap: 20px; }
     .nav-blog { color: rgba(255,255,255,0.8); font-weight: 600; }
-    .nav-blog:hover { color: #ffffff; }
+    .nav-blog:hover { color: var(--alza-white); }
 
     /* ──────────────────────────────
        HERO
@@ -140,7 +141,7 @@
     }
     #hero h1 em {
       font-style: normal;
-      color: #f9b233;
+      color: var(--alza-gold);
     }
     #hero p.pitch {
       font-size: clamp(1.05rem, 2vw, 1.2rem);
@@ -157,7 +158,7 @@
     }
     #hero p.hero-offer {
       font-size: clamp(0.95rem, 1.8vw, 1.05rem);
-      color: #f9b233;
+      color: var(--alza-gold);
       max-width: 600px;
       margin: 0 auto 32px;
       font-weight: 600;
@@ -414,7 +415,7 @@
     }
     .pricing-features li:last-child { border-bottom: none; }
     .pricing-terms { text-align: center; margin-top: 28px; font-size: 0.95rem; color: var(--text-muted); }
-    .pricing-terms a { color: #0F3460; font-weight: 700; }
+    .pricing-terms a { color: var(--alza-blue); font-weight: 700; }
     .pricing-features li::before {
       content: "✓";
       color: var(--accent);
@@ -423,7 +424,7 @@
     }
     .tbd-note {
       font-size: 0.8rem;
-      color: #f9b233;
+      color: var(--alza-gold);
       font-weight: 600;
       background: rgba(249,178,51,0.1);
       border: 1px solid rgba(249,178,51,0.3);

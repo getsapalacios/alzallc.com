@@ -1,0 +1,13 @@
+/* Alza brand colors. The one place this site sets them.
+   Copy of the Alza brand tokens; a drift check compares it to the brand file.
+   Change a color here only, never in a page. */
+:root {
+  --alza-white: #FFFFFF;
+  --alza-light: #F8F9FC;
+  --alza-navy: #1A1A2E;
+  --alza-gold: #F9B233;
+  --alza-gold-hover: #E09A1A;
+  --alza-blue: #0F3460;
+  --alza-muted: #6B7280;
+  --alza-border: #E2E6EF;
+}
