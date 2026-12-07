@@ -6,7 +6,7 @@ description: "Most callers don't leave a voicemail, and some call someone else. 
 permalink: /blog/missed-call-alert/
 image:
   path: /assets/images/blog/missed-call-alert.png
-  alt: "A phone showing a missed call alert, so the owner knows right away when a call slips through"
+  alt: "A phone screen showing a missed call alert beside the headline Know the moment a call slips through"
 date: 2026-12-07 05:00:00 -0600
 ---
 
