@@ -7,7 +7,7 @@ permalink: /blog/monthly-report-automation/
 image:
   path: /assets/images/blog/monthly-report-automation.png
   alt: "A monthly owner report assembled automatically from several systems"
-date: 2026-12-08 06:00:00 -0600
+date: 2026-12-08 00:00:00 -0600
 ---
 
 # How to produce your monthly owner or business report in minutes instead of a weekend
