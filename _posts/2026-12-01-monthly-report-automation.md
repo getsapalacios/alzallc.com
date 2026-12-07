@@ -115,7 +115,9 @@ You can do this before you automate anything:
 
 Once you have a fixed template, a list of sources and a set of checks, you have everything needed to automate the report.
 
-**[Download the one-page checklist (PDF)](/assets/downloads/monthly-report-automation-checklist.pdf)**
+<div class="kit-signup" id="checklist">
+<script async data-uid="0b6325fd10" src="https://alza-services-llc.kit.com/0b6325fd10/index.js"></script>
+</div>
 
 ## Tell us what you are dealing with
 
