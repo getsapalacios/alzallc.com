@@ -1,6 +1,5 @@
 ---
 layout: post
-published: false
 title: "How to produce your monthly owner or business report in minutes instead of a weekend"
 seo_title: "Automate Your Monthly Report: Minutes, Not a Weekend"
 description: "How small businesses and property managers can build monthly owner reports automatically, and how to choose between software, a hire, or done for you."
@@ -8,7 +7,7 @@ permalink: /blog/monthly-report-automation/
 image:
   path: /assets/images/blog/monthly-report-automation.png
   alt: "A monthly owner report assembled automatically from several systems"
-date: 2026-12-01 06:00:00 -0600
+date: 2026-12-08 06:00:00 -0600
 ---
 
 # How to produce your monthly owner or business report in minutes instead of a weekend
@@ -115,7 +114,9 @@ You can do this before you automate anything:
 
 Once you have a fixed template, a list of sources and a set of checks, you have everything needed to automate the report.
 
-**[Download the one-page checklist (PDF)](/assets/downloads/monthly-report-automation-checklist.pdf)**
+<div class="kit-signup" id="checklist">
+<script async data-uid="0b6325fd10" src="https://alza-services-llc.kit.com/0b6325fd10/index.js"></script>
+</div>
 
 ## Tell us what you are dealing with
 
