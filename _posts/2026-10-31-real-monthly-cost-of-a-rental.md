@@ -3,6 +3,7 @@ layout: post
 title: "The real monthly cost of a rental, in plain math"
 seo_title: "The Real Monthly Cost of a Rental, in Plain Math"
 description: "A listing shows the rent and a mortgage estimate. Here is a simple way to add taxes, insurance and HOA dues and see if a rental really pays."
+category: Real estate and property management
 permalink: /blog/real-monthly-cost-of-a-rental/
 image:
   path: /assets/images/blog/real-monthly-cost-of-a-rental.png

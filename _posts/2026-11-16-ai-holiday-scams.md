@@ -3,6 +3,7 @@ layout: post
 title: "AI holiday scams: two ways scammers can hit your store, and three checks to do this week"
 seo_title: "AI Holiday Scams: Three Checks for Small Stores"
 description: "Copycat stores and account takeover are two different holiday scams. Three checks a small store owner can do this week, with sources."
+category: Running your business
 permalink: /blog/ai-holiday-scams/
 image:
   path: /assets/images/blog/ai-holiday-scams.png

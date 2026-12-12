@@ -19,3 +19,8 @@ To remove it for good, move it back to `_drafts/` instead.
 ## Preview locally
     jekyll serve --drafts --unpublished
 Then open http://localhost:4000/blog/.
+
+## Category
+Give every post one `category:` in its header, spelled exactly as in `_data/blog_categories.yml`.
+A category button shows on `/blog/` once two live posts use it. Link straight to one with
+`/blog/#home-services`. Posts that fit any industry use `Running your business`.
