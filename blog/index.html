@@ -8,18 +8,55 @@ description: Practical notes on AI automation and operations for small businesse
 <p class="meta">Practical notes on AI automation and operations for small businesses.</p>
 
 {% if site.posts.size > 0 %}
+{% comment %}Buttons appear only for categories with two or more live posts, and only when the script below runs.{% endcomment %}
+{% assign shown = "" | split: "" %}
+{% for name in site.data.blog_categories %}
+  {% assign in_category = site.posts | where: "category", name %}
+  {% if in_category.size > 1 %}{% assign shown = shown | push: name %}{% endif %}
+{% endfor %}
+{% if shown.size > 1 %}
+<div class="post-filters" role="group" aria-label="Show posts by category" hidden>
+  <button type="button" data-filter="" aria-pressed="true">All posts</button>
+  {% for name in shown %}
+  <button type="button" data-filter="{{ name | slugify }}" aria-pressed="false">{{ name }}</button>
+  {% endfor %}
+</div>
+{% endif %}
 <ul class="post-list">
   {% for post in site.posts %}
-  <li>
+  <li data-category="{{ post.category | slugify }}">
     <a class="post-card" href="{{ post.url }}">
       {% if post.image.path %}<img class="post-card-image" src="{{ post.image.path | relative_url }}" alt="{{ post.image.alt | escape }}" width="1200" height="630" loading="lazy" />{% endif %}
       <h3>{{ post.title }}</h3>
-      <p>{{ post.date | date: "%B %-d, %Y" }}</p>
+      <p>{{ post.date | date: "%B %-d, %Y" }}{% if shown contains post.category %} · {{ post.category }}{% endif %}</p>
       {% if post.description %}<p class="summary">{{ post.description }}</p>{% endif %}
     </a>
   </li>
   {% endfor %}
 </ul>
+<script>
+  (function () {
+    var bar = document.querySelector('.post-filters');
+    if (!bar) return;
+    var buttons = bar.querySelectorAll('button');
+    var posts = document.querySelectorAll('.post-list li');
+    function show(slug) {
+      var known = Array.prototype.some.call(buttons, function (b) { return b.dataset.filter === slug; });
+      if (!known) slug = '';
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.filter === slug)); });
+      posts.forEach(function (li) { li.hidden = slug !== '' && li.dataset.category !== slug; });
+    }
+    bar.addEventListener('click', function (e) {
+      if (e.target.tagName !== 'BUTTON') return;
+      var slug = e.target.dataset.filter;
+      history.replaceState(null, '', slug ? '#' + slug : location.pathname);
+      show(slug);
+    });
+    window.addEventListener('hashchange', function () { show(location.hash.slice(1)); });
+    bar.hidden = false;
+    show(location.hash.slice(1));
+  })();
+</script>
 {% else %}
 <p class="empty">New posts are on the way.</p>
 {% endif %}

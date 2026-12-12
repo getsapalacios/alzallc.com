@@ -1,0 +1,7 @@
+# Blog categories, in the order they show on /blog/.
+# A post picks one with `category:` in its header, spelled exactly as here.
+# A category shows on the blog once it has two live posts.
+- Home services
+- Real estate and property management
+- Professional services
+- Running your business

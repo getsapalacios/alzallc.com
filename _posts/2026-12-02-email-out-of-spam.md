@@ -3,6 +3,7 @@ layout: post
 title: "Your follow-up might be landing in spam: 3 settings to check"
 seo_title: "Is Your Follow-Up Email Landing in Spam? 3 Settings to Check"
 description: "Three settings on your email domain (SPF, DKIM and DMARC) help your follow-up email arrive. What changed in 2024 and the one question to ask this week."
+category: Running your business
 permalink: /blog/email-out-of-spam/
 image:
   path: /assets/images/blog/email-out-of-spam.png
