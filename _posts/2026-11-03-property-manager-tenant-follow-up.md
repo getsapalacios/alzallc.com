@@ -3,6 +3,7 @@ layout: post
 title: "How property managers can stop chasing tenants for rent, renewals and maintenance updates"
 seo_title: "Tenant Follow-Up for Property Managers: Stop Chasing by Hand"
 description: "How small property managers can automate rent reminders, renewals and maintenance updates, and how to choose between software, a hire, or done for you."
+category: Real estate and property management
 permalink: /blog/property-manager-tenant-follow-up/
 image:
   path: /assets/images/blog/property-manager-tenant-follow-up.png

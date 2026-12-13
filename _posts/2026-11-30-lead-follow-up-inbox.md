@@ -3,6 +3,7 @@ layout: post
 title: "Why leads go cold in your inbox, and how to follow up within 5 minutes without living in email"
 seo_title: "Why Leads Go Cold in Your Inbox (and How to Fix It)"
 description: "Small businesses lose leads to slow replies. Compare your options for fast lead follow-up: software, an assistant, an agency, or done for you."
+category: Running your business
 permalink: /blog/lead-follow-up-inbox/
 image:
   path: /assets/images/blog/lead-follow-up-inbox.png

@@ -3,6 +3,7 @@ layout: post
 title: "Your \"call them back\" notes never become calls. Here's the system we use instead."
 seo_title: "Call Them Back Notes: A Callback System That Works"
 description: "Why \"call them back\" lists never turn into calls, the follow-up system we run for our own business, and a callback checklist you can copy."
+category: Running your business
 permalink: /blog/call-them-back-notes/
 image:
   path: /assets/images/blog/callback-notes.png

@@ -3,6 +3,7 @@ layout: post
 title: "Why a person should check every automation before it touches your customers"
 seo_title: "Why a Person Should Check Every Automation"
 description: "AI tools can be wrong in a confident voice. Why a human check before anything reaches your customers matters, with real cases and five questions to ask."
+category: Running your business
 permalink: /blog/human-oversight/
 image:
   path: /assets/images/blog/human-oversight.png

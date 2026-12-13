@@ -3,6 +3,7 @@ layout: post
 title: "Know the moment a call slips through"
 seo_title: "Missed Calls: Know the Moment a Call Slips Through"
 description: "Most callers don't leave a voicemail, and some call someone else. Why knowing about every missed call matters, and a simple three-step habit."
+category: Running your business
 permalink: /blog/missed-call-alert/
 image:
   path: /assets/images/blog/missed-call-alert.png

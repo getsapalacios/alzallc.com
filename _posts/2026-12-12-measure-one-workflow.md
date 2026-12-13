@@ -3,6 +3,7 @@ layout: post
 title: "Before you pay for AI, measure one workflow"
 seo_title: "Before You Pay for AI, Measure One Workflow"
 description: "Most owners never put a number on the time AI tools cost them. Here's a five-minute way to baseline one workflow before you spend another dollar."
+category: Running your business
 permalink: /blog/measure-one-workflow/
 image:
   path: /assets/images/blog/measure-one-workflow.png
