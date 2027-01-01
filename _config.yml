@@ -23,6 +23,7 @@ exclude:
   - demo/
   - sprint-2026-3
   - .github
+  - scripts/
 
 # Keep checklists for held posts out of sitemap.xml.
 defaults:

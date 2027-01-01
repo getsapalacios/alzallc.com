@@ -127,7 +127,7 @@
   </nav>
 
   <main>
-    <div class="container narrow">
+    <div class="container{% unless page.wide %} narrow{% endunless %}">
       {{ content }}
     </div>
   </main>
@@ -137,6 +137,7 @@
       <span class="footer-logo">Alza<span>.</span>Services</span>
       <p>&copy; 2026 Alza Services LLC. All rights reserved. &nbsp;|&nbsp; admin@alzallc.com</p>
       <div class="footer-links">
+        <a href="/roadmap/">Product roadmaps</a>
         <a href="/blog/">Blog</a>
         <a href="/terms.html">Terms &amp; Conditions</a>
         <a href="/privacy.html">Privacy Policy</a>
